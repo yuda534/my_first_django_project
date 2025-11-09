@@ -1,5 +1,5 @@
 h2 {
-    color: rgb(189, 27, 65);
+    color: rgb(65, 38, 215);
 }
 
 .gallery {
@@ -14,7 +14,7 @@ h2 {
   margin-bottom: 2%;
   display: flex;
   flex-direction: column;
-  background: #f7bde8;
+  background: #51d22a;
   border-radius: 16px;
   max-width: 320px;
   max-height: 650px;
@@ -31,7 +31,7 @@ h2 {
   margin-left: 5%;
   margin-right: 5%;
   font-size: 1.2rem;
-  color: #000000;
+  color: #e89120;
   line-height: 1.4;
   max-height: 4em;
   min-height: 4em;
@@ -47,20 +47,20 @@ h2 {
 }
 
 .product-price {
-  color: #cd1bb5;
+  color: #f5078a;
   align-self: center;
   font-size: 1.5rem;
   font-family: monospace;
 }
 
 .product-category{
-  color: rgb(108, 4, 156);
+  color: rgb(213, 31, 198);
   margin-left: 5%;
   margin-right: 5%;
 }
 
 .product-brand {
-  color: rgb(108, 4, 156);
+  color: rgb(211, 229, 45);
   margin-left: 5%;
   margin-right: 5%;
 }
@@ -70,7 +70,7 @@ h2 {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #d478f8;
+  background: #02eef2;
   border-radius: 20px;
   min-width: 300px;
   min-height: 50px;
